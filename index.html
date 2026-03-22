@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BINGO Number Generator</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>BINGO</h1>
+            <p class="subtitle">PREMIUM GENERATOR</p>
+        </header>
+
+        <main>
+            <div class="display-section">
+                <div class="current-number-card" id="current-number-card">
+                    <span class="prefix" id="number-prefix"></span>
+                    <span class="number" id="current-number">--</span>
+                </div>
+                <div class="controls">
+                    <button id="draw-btn" class="btn-primary">抽選する</button>
+                    <button id="reset-btn" class="btn-secondary">リセット</button>
+                </div>
+            </div>
+
+            <div class="history-section">
+                <h2>履歴 / ボード</h2>
+                <div class="bingo-board" id="bingo-board">
+                    <!-- Numbers 1-75 will be generated here -->
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
